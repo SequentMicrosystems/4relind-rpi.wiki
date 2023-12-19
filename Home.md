@@ -71,7 +71,7 @@ us to add several new features:
 ![image](https://github.com/SequentMicrosystems/4relind-rpi/assets/63238534/f210a975-776a-46ae-a941-241e76519bc1)
 
 
-> You do not need the jumpers when using only one card. See STACK LEVEL JUMPERS section if you
+> You do not need the jumpers when using only one card. See [Stack Level Jumpers](#stack-level-jumpers) section if you
 plan to use multiple cards
 
 4. All the required female mating connectors.
