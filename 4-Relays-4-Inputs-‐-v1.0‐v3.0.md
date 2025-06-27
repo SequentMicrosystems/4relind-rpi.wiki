@@ -41,17 +41,6 @@ Up to eight cards can be stacked on top of one Raspberry Pi. The 4-RELAYS-4-INPU
 I2C bus using only two of the Raspberry Pi’s GPIO pins to manage all eight cards. This feature leaves the
 remaining 24 GPIOs available for the user.
 
-#### New Features For Version 4
-
-The 4.0 release of the card replaced the I/O expander with a local processor. This enhancement allowed
-us to add several new features:
-
-- Independent RS485 (no Raspberry Pi needed)
-- MODBUS protocol allows the card to be controlled from any PLC
-- Transition counters to 400 Hz on all inputs
-- Input counters with cumulative or PPS (pulse per second) reading up to 400 Hz
-- 2 x Quadrature encoder inputs reading up to 400 PPS
-- PWM inputs on each channel, reading both the fill factor and the frequency
 
 ## What Is In Your Kit
 
@@ -88,14 +77,14 @@ plan to use multiple cards
 3. Install the 4-RELAYS software from github.com:
 ```bash
 cd
-git clone https://github.com/SequentMicrosystems/4relplus-rpi.git
-cd 4relplus-rpi
+git clone https://github.com/SequentMicrosystems/4relind-rpi.git
+cd 4relind-rpi
 sudo make install
 ```
 
 4. Run the software:
 ```bash
-4relplus
+4relind
 ```
 > The program will respond with a list of available commands.
 
