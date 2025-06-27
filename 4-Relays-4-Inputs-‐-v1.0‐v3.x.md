@@ -2,6 +2,8 @@
 
 ![image](https://github.com/SequentMicrosystems/4relind-rpi/assets/63238534/9add11ef-23fa-499d-bd9d-fa3a9ba10f8b)
 
+**OLD! To be used only with the v1.0 to v3.x of the card.**
+
 The 4-RELAYS-4-INPUTS card is a stackable expansion card for Raspberry Pi. It is compatible with all
 Raspberry Pi versions from Zero to 4. It offers a compact and inexpensive solution for adding up to 32
 relays to your Raspberry Pi project. In addition, the card can read 4 optically isolated, digital inputs,
